@@ -117,7 +117,7 @@ console.log(typeof hp, typeof firstname)
 console.log("Oppgave 7:")
 
 
-console.log("${firstname}, har, ${hp}")
+console.log(`${firstname} har ${hp} hp`)
 
 // Oppgave 8 (middels)
 // Skriv ut 5 + 5, deretter "5" + 5, deretter Number("5") + 5.
@@ -126,6 +126,11 @@ console.log("${firstname}, har, ${hp}")
 //            55
 //            10
 
+console.log("Oppgave 8:")
+
+console.log(5 + 5)
+console.log("5" + 5)
+console.log(Number("5") + 5)
 
 // Oppgave 9 (middels)
 // 17 elever skal deles i lag på 4. Bruk / og % .
@@ -134,6 +139,10 @@ console.log("${firstname}, har, ${hp}")
 // Forventet: 4 lag
 //            1 til overs
 
+console.log("Oppgave 9:")
+
+console.log(Math.floor(17 / 4))
+console.log(Math.floor(17 % 4))
 
 // ---------------- VALG MED IF ----------------
 // if kjører koden bare når betingelsen er sann. else kjører ellers.
@@ -145,12 +154,32 @@ console.log("${firstname}, har, ${hp}")
 // const temp = -8. Skriv ut "Kuldegrader" hvis temp er under 0.
 // Forventet: Kuldegrader
 
+console.log("Oppgave 10:")
+
+const temp = -8
+
+if (temp < 0)
+    
+    console.log("kuldegrader")
+
+    else
+
+        console.log("varmegrader")
 
 // Oppgave 11 (grunnleggende)
 // Bruk hp fra oppgave 2. Hvis hp er 0 eller mindre: "Game over".
 // Ellers: "Spillet fortsetter".
 // Forventet: Spillet fortsetter
 
+console.log("Oppgave 11:")
+
+if (hp <= 0)
+
+    console.log("Game over")
+
+    else
+
+        console.log("Spillet fortsetter")
 
 // Oppgave 12 (middels)
 // const klokka = 21. Bruk if, else if og else:
