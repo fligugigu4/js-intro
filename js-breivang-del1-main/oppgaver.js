@@ -277,25 +277,36 @@ console.log("Oppgave 17:")
 
 let sum = 0
 
-for (Tall = 1; Tall <= 100; Tall++)
-    
-    sum = 
-
+for (let Tall = 1; Tall <= 100; Tall++) { 
+    sum = Tall + sum
     console.log(sum)
-
+}
 // Oppgave 18 (middels)
 // Lag let bossHp = 100. Hvert slag tar 15 hp. Bruk en while-løkke og tell
 // hvor mange slag som trengs før bossHp er 0 eller mindre.
 // Forventet: 7 slag
 
+console.log("Oppgave 18:")
 
+let bossHP = 100
+let slag = 0
+
+while (bossHP > 0) {
+    slag = slag + 1
+    bossHP = bossHP - 15
+}
+console.log("det tok", slag, "slag")
 // Oppgave 19 (avansert)
 // Skriv ut tallene 1 til 15. Er tallet delelig med 3, skriv "Nord" i stedet.
 // Delelig med 5: "Lys". Delelig med både 3 og 5: "Nordlys".
 // Tips: tall % 3 === 0 betyr delelig med 3.
 // Forventet: 1, 2, Nord, 4, Lys, Nord, 7, 8, Nord, Lys, 11, Nord, 13, 14, Nordlys
 
+console.log("Oppgave 19:")
 
+for (let tal = 1; tal <= 15; tal++) {
+
+}
 // ---------------- ARRAYS ----------------
 // En array er en liste: const fag = ["Utvikling", "Driftstøtte"];
 //   fag[0]          første verdi (indeks starter på 0)
