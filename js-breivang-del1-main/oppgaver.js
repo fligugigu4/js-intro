@@ -187,6 +187,19 @@ if (hp <= 0)
 // Forventet: God kveld
 // Test også: endre klokka til 8 og kjør på nytt. Da skal det stå God morgen.
 
+console.log("Oppgave 12:")
+
+const klokka = 21
+
+if (klokka < 10)
+    console.log("God morgen")
+
+else if (klokka < 18)
+    console.log("God dag")
+
+else
+    console.log("God kveld")
+
 
 // Oppgave 13 (middels)
 // Det er gode sjanser for nordlys når skydekket er under 30 OG klokka er 18 eller mer.
@@ -194,12 +207,35 @@ if (hp <= 0)
 // Forventet: Gode sjanser for nordlys
 // Test også: skydekke = 80 skal gi: Dårlige sjanser i kveld
 
+console.log("Oppgave 13:")
+
+const skydekke = 20
+
+const time = 22
+
+if (skydekke < 30 && time >= 18)
+    console.log("gode sjanser for nordlys")
+
+else
+    console.log("dårlige sjanser for nordlys")
 
 // Oppgave 14 (avansert)
 // Billett til Fjellheisen: barn under 12 betaler 50 kr, 67 år og eldre betaler 60 kr,
 // alle andre betaler 100 kr. Lag let alder og skriv ut prisen.
 // Forventet: alder 8 -> 50 kr,  alder 30 -> 100 kr,  alder 70 -> 60 kr
 
+console.log("Oppgave 14:")
+
+let alder = 8
+
+if (alder < 12)
+    console.log("Pris: 50")
+
+else if (alder >= 67)
+    console.log("Pris: 60")
+
+else
+    console.log("Pris: 100")
 
 // ---------------- LØKKER ----------------
 // En løkke gjentar kode.
@@ -214,18 +250,38 @@ if (hp <= 0)
 //            4
 //            5
 
+console.log("Oppgave 15:")
+
+
+for (let tall = 1; tall <= 5; tall++) 
+    console.log(tall)
 
 // Oppgave 16 (grunnleggende)
 // En rakett skal skytes opp fra Andøya. Tell ned fra 10 til 1 med en for-løkke,
 // og skriv ut "Liftoff!" etter løkka.
 // Forventet: 10, 9, 8 ... 1 (én per linje), så Liftoff!
 
+console.log("Oppgave 16:")
+
+for (let nedtelling = 10; nedtelling >= 1; nedtelling--)
+    console.log(nedtelling)
+
+console.log("Liftoff!")
 
 // Oppgave 17 (middels)
 // Regn ut summen av alle tallene fra 1 til 100 med en løkke.
 // Tips: let sum = 0; før løkka.
 // Forventet: 5050
 
+console.log("Oppgave 17:")
+
+let sum = 0
+
+for (Tall = 1; Tall <= 100; Tall++)
+    
+    sum = 
+
+    console.log(sum)
 
 // Oppgave 18 (middels)
 // Lag let bossHp = 100. Hvert slag tar 15 hp. Bruk en while-løkke og tell
